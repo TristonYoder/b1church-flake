@@ -8,11 +8,11 @@
 # changes when upstream does.
 {
   registry = "ghcr.io/tristonyoder/b1church";
-  tag = "uda9c0f1bb33e";
+  tag = "u1a51b105d417";
 
   upstream = {
-    api = "64ae4f2dae73f57f9cf7f1903d67f0bac2615303";
-    admin = "400630988e93373480cbf4c78de3b7a719f3d52f";
-    portal = "979a6f823e76a2244bf939b7285b47d2d8b763f7";
+    api = "c84c06bd08c3a54d11bc790e3b8aac1ed697840f";
+    admin = "b492962e62613bb33e60864d8df3bd88c19ebb85";
+    portal = "993ad9dfff766eff86ca5cf657d500ac7a4d6990";
   };
 }
